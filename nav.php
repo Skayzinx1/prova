@@ -1,0 +1,1 @@
+<aside class="sidebar"><div class="sidebar-header"><h3>Menu</h3></div><nav class="sidebar-nav"><ul><li><a href="/lp3_projeto/">Início</a></li><li><a href="/lp3_projeto/cadastros">Cadastros</a></li></ul></nav></aside>
